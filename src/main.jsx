@@ -41,7 +41,7 @@ import './style.css'
 import './sections.css'
 import './dialogs.css'
 
-const pdf = '/Radha-Upadhaye-Resume.pdf'
+const pdf = '/Radha-Upadhaye-Resume.pdf?v=2'
 const root = document.documentElement
 const section = (text) => '#' + text.toLowerCase()
 const external = { target: '_blank', rel: 'noopener noreferrer' }

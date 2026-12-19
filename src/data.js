@@ -1,8 +1,8 @@
 export const nav = ['Home', 'About', 'Skills', 'Projects', 'Journey', 'Contact']
 export const github = 'https://github.com/avdhut4107/radha-portfolio'
 export const linkedin = 'https://www.linkedin.com/in/radha-upadhye-17482644b/'
-export const email = 'radhasupadhye26@gmail.com'
-export const phone = '+91 88057 59432'
+export const email = 'aaaaaaaaaaaa@gmail.com'
+export const phone = '+91 80803 14444'
 export const roles = [
   'Engineering Student',
   'Web Developer',

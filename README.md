@@ -2,7 +2,7 @@
 
 [Open the portfolio](https://radha-portfolio-production.up.railway.app) · [Download the résumé](https://radha-portfolio-production.up.railway.app/Radha-Upadhaye-Resume.pdf)
 
-![The portfolio opens on a floating garden with interactive 3D icons](docs/preview.png)
+![Portfolio theme preview with the illustrated avatar](docs/preview.png)
 
 This single-page portfolio presents Radha’s first year at MIT Academy of Engineering, her interest in UI/UX and her national-level badminton experience.
 
@@ -13,6 +13,8 @@ This single-page portfolio presents Radha’s first year at MIT Academy of Engin
 - Filter and run [Focus Fern](src/focus.jsx), [Rally Point](src/rally.jsx) and [Hue Garden](src/hue.jsx). All three are practice projects included in this repository.
 - Use the moon or sun button to change themes. Pause motion using the button at the bottom right of the introduction. The page respects reduced-motion preferences and has a CSS fallback for WebGL.
 - The contact form validates the visitor’s details and prepares a Gmail or email-app draft. The visitor chooses when to send. No contact form data is stored on the server.
+
+The deployed site uses a portrait supplied separately. For a local portrait, place a WebP image at `art/radha-portrait.webp` before starting the build. Without this file, the project uses the illustrated avatar.
 
 ## Run locally
 

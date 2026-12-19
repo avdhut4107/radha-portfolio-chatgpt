@@ -32,6 +32,11 @@ try {
   const read = (selector) => page.locator(selector).first().innerText()
   const site = await page.goto(target, { waitUntil: 'networkidle', timeout: 35000 })
   assert.equal(site.status(), 200)
+  const portrait = page.locator('.portrait img')
+  await portrait.evaluate((img) => img.decode())
+  assert.equal(await portrait.getAttribute('alt'), 'Radha Upadhaye')
+  assert.equal(await portrait.getAttribute('src'), '/radha-portrait.webp')
+  assert.ok(await portrait.evaluate((img) => img.naturalWidth > 0))
   assert.equal((await read('h1')).replace(/\s+/g, ' '), 'Radha Upadhaye.')
   assert.equal(
     (await page.locator('.scene canvas').count()) +
@@ -94,7 +99,9 @@ try {
   await button('Prepare email')
   const mail = await page.locator('.draft .btn').getAttribute('href')
   assert.equal(new URL(mail).pathname, 'aaaaaaaaaaaa@gmail.com')
-  const gmail = await page.locator('.draft a[href^="https://mail.google.com/"]').getAttribute('href')
+  const gmail = await page
+    .locator('.draft a[href^="https://mail.google.com/"]')
+    .getAttribute('href')
   assert.equal(new URL(gmail).searchParams.get('to'), 'aaaaaaaaaaaa@gmail.com')
   const phoneLink = page.locator('.contact-links a[href^="tel:"]')
   assert.equal(await phoneLink.getAttribute('href'), 'tel:+918080314444')

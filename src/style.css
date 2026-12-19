@@ -475,8 +475,8 @@ h1 > span {
   isolation: isolate;
   transform: translateY(calc(var(--shift) * 0.145));
 }
-.island,
-.island-shadow,
+.portrait,
+.portrait-shadow,
 .trail,
 .scene canvas,
 .sun-halo,
@@ -496,22 +496,37 @@ h1 > span {
 [data-theme='dark'] .sun-halo {
   opacity: 0.17;
 }
-.island {
-  width: 80%;
-  top: 5%;
-  left: 10%;
+.portrait {
+  width: 69%;
+  aspect-ratio: 1;
+  top: 12%;
+  left: 15.5%;
+  padding: 1.6%;
   z-index: 1;
-  transform: translate3d(calc(var(--mx) * -7px), calc(var(--my) * -4px), 0);
+  border-radius: 50%;
+  background: linear-gradient(145deg, #ffffff 12%, #f3ffdf 57%, #c4e499);
+  box-shadow:
+    inset 0 2px 3px #fff,
+    0 3px 0 #b3e16d,
+    0 7px 0 #539a4b,
+    0 12px 0 #216941,
+    0 22px 32px #154a2c29;
+  transform: perspective(1050px) translate3d(calc(var(--mx) * -7px), calc(var(--my) * -4px), 0)
+    rotateX(calc(var(--my) * -4deg)) rotateY(calc(var(--mx) * 5deg));
   transition: transform 0.5s ease-out;
+  animation: hover-portrait 6s ease-in-out infinite;
 }
-.island img {
+.portrait img {
   display: block;
   width: 100%;
-  height: auto;
-  filter: drop-shadow(0 16px 17px #335c2114);
-  animation: float 6s ease-in-out infinite;
+  height: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: inherit;
+  box-shadow: 0 0 0 1px #335c2130;
 }
-.island-shadow {
+.portrait-shadow {
   bottom: 8%;
   left: 21%;
   width: 59%;
@@ -550,7 +565,7 @@ h1 > span {
 }
 .sp2 {
   top: 40%;
-  left: 15%;
+  left: 10%;
   width: 3%;
   color: #ecac1e;
 }
@@ -700,9 +715,9 @@ h1 > span {
   color: #ffb629;
   font-size: clamp(35px, 6vw, 76px);
 }
-@keyframes float {
+@keyframes hover-portrait {
   50% {
-    transform: translateY(-2%);
+    translate: 0 -2%;
   }
 }
 @keyframes shadow {

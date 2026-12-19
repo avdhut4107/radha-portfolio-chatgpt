@@ -1,6 +1,6 @@
 # Artwork
 
-The three illustrations below were generated using the built-in ImageGen tool with transparent backgrounds. The avatar is an illustration, not a photograph of Radha. The rest of the scene uses original Three.js geometry, SVG, and CSS.
+The live site displays a separately supplied portrait in a floating CSS frame. The repository includes the original illustrated avatar as a fallback. Three.js renders the floating icons. The illustrations below were generated using the built-in ImageGen tool.
 
 ## art/radha.png
 

@@ -153,13 +153,13 @@ export function Scene({ still, openTerminal }) {
       <Star className="sp2" />
       <Star className="sp3" />
       <Star className="sp4" />
-      <div className="island-shadow" />
-      <div className="island">
+      <div className="portrait-shadow" />
+      <div className="portrait">
         <img
-          width="1254"
-          height="1254"
-          src="/radha.webp"
-          alt="3D illustration of Radha with her laptop on a floating island of grass and daisies"
+          width="1181"
+          height="1280"
+          src="/radha-portrait.webp"
+          alt="Radha Upadhaye"
           fetchPriority="high"
         />
       </div>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4fbe9" />
+    <title>Radha Upadhaye · AI Engineering & UI/UX</title>
+    <meta
+      name="description"
+      content="Explore Radha Upadhaye’s web projects, design interests and journey from national badminton to AI engineering at MIT Academy of Engineering."
+    />
+    <link rel="icon" type="image/svg+xml" href="/sprout.svg" />
+    <link rel="preload" href="/radha.webp" as="image" fetchpriority="high" />
+    <script>
+      try {
+        if (localStorage.getItem('radha-theme') === 'dark')
+          document.documentElement.dataset.theme = 'dark'
+        const setting = localStorage.getItem('radha-motion')
+        if (
+          setting === 'off' ||
+          (setting === null && matchMedia('(prefers-reduced-motion: reduce)').matches)
+        )
+          document.documentElement.dataset.still = 'true'
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

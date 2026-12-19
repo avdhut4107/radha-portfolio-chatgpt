@@ -1,0 +1,10 @@
+.local/
+node_modules/
+.git/
+dist/
+.env*
+public/*.webp
+tests/
+docs/
+*.log
+test-results/
